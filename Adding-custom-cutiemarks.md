@@ -1,4 +1,4 @@
-A guide on how to add your cutiemark to the game for personal use.
+A guide on how to add your cutiemarks to the game for personal use.
 NOTE: You can also post your content to our [Discord server](https://discord.gg/Bwnh2SVV7S) to get a chance to have it added to the mod officially.
 
 ## 1. Prepare the image file.
